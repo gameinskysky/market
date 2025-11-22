@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Global Market Sentinel",
+  "description": "A real-time financial intelligence dashboard that aggregates global finance, political, and military news to predict stock market impacts on US, Japan, and China, powered by Gemini Google Search Grounding.",
+  "requestFramePermissions": []
+}
